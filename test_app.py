@@ -24,6 +24,6 @@ def test_health_endpoint(client):
 
     data = response.get_json()
 
-    assert data["status"] == "UP"
+    assert data["status"] == "DOWN"
     assert data["application"] == "DevOps Demo App"
     assert data["version"] == "1.0"
